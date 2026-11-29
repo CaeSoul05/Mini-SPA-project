@@ -12,3 +12,4 @@ A mini single-page app based on my favorite video games. It uses Bootstrap for i
 ## Run
 
 Open `SPAindex.html` in a browser. The Bootstrap stylesheet loads from its CDN; the game artwork is included alongside the HTML, CSS, and JavaScript files.
+Alternatively, for included mobile compatibility, open this link to the live page hosted via github pages: https://caesoul05.github.io/Mini-SPA-project/ 
