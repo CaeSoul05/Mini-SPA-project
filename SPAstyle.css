@@ -1,0 +1,131 @@
+/* The custom theme builds on Bootstrap's responsive grid and utility classes. */
+:root {
+  color-scheme: dark;
+  --page: #101820;
+  --panel: #1b2833;
+  --line: #40515e;
+  --accent: #a9e7ff;
+  --muted: #d5dfe5;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--page);
+  color: #f4f7fa;
+  font: 1rem/1.6 Arial, sans-serif;
+}
+
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.site-header, .site-footer {
+  background: #111d26;
+  border-color: var(--line) !important;
+}
+
+.brand {
+  color: #f4f7fa;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav-link {
+  color: var(--muted);
+  border-radius: .35rem;
+}
+
+.nav-link:hover, .nav-link:focus, .nav-link.active {
+  color: var(--page);
+  background: var(--accent);
+}
+
+.hero {
+  min-height: 330px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, #101820 10%, #101820e8 55%, #10182055),
+    url("helldivers2.jpg") center 40% / cover;
+  border: 1px solid var(--line);
+  border-radius: .8rem;
+}
+
+.hero-copy { max-width: 620px; }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.1; }
+.text-accent { color: var(--accent); }
+
+.btn-accent {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--page);
+  font-weight: 700;
+}
+
+.btn-accent:hover, .btn-accent:focus {
+  border-color: #fff;
+  background: #fff;
+  color: var(--page);
+}
+
+.game-card {
+  height: 100%;
+  overflow: hidden;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+}
+
+.game-card img {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+}
+
+.game-card .card-body { padding: 1rem; }
+.game-card h3 { font-size: 1.2rem; }
+.game-card p { color: var(--muted); }
+
+.game-tag {
+  display: inline-block;
+  padding: .2rem .55rem;
+  border: 1px solid #527184;
+  border-radius: 99px;
+  color: var(--accent);
+  font-size: .8rem;
+}
+
+.feature-panel, .quiz-panel {
+  padding: clamp(1.25rem, 4vw, 2rem);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+}
+
+.quiz-choice {
+  display: block;
+  margin: .5rem 0;
+  padding: .7rem .85rem;
+  background: #263744;
+  border: 1px solid #526473;
+  border-radius: .4rem;
+  cursor: pointer;
+}
+
+.quiz-choice:has(input:checked) { border-color: var(--accent); }
+.quiz-choice input { margin-right: .55rem; }
+.quiz-choice.correct { border-color: #5fd18a; color: #9af0b7; }
+.quiz-choice.incorrect { border-color: #ff7777; color: #ffaaaa; }
+.quiz-result { min-height: 1.6em; color: var(--accent); font-weight: 700; }
+.loading-message { padding: 2rem; }
+
+@media (max-width: 575.98px) {
+  .hero { min-height: 280px; }
+  .game-card img { height: 230px; }
+  .site-header .container { align-items: flex-start !important; }
+}
