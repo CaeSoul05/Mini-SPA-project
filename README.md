@@ -2,6 +2,8 @@
 
 A mini single-page app based on my favorite video games. It uses Bootstrap for its responsive layout and vanilla JavaScript to render the Home, Game Library, and Quick Quiz views without reloading.
 
+A previous error concerning file names being inconsistent has been fixed.
+
 ## Components and state
 
 - The shared header, game cards, and footer are reusable rendering components.
